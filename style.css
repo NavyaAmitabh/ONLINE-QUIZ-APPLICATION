@@ -1,0 +1,23 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    color:rgb(224, 107, 103);
+    background-color: rgb(241, 241, 132);
+}
+
+label {
+    display: block;
+    margin: 8px 0;
+}
+
+button {
+    margin-top: 15px;
+    margin-right: 10px;
+    padding: 6px 12px;
+}
+
+#feedback {
+    font-weight: bold;
+    margin-top: 10px;
+}
